@@ -2,9 +2,9 @@
 
 A tiny two-stage pipeline for learning web scraping and basic data engineering.
 
-1. **`scraper/`** — run a prebuilt [MrScraper](https://mrscraper.com/) AI scraper
-   (it renders JS-heavy, anti-bot pages and extracts fields server-side) and
-   normalize the structured JSON into flat listing rows.
+1. **`scraper/`** — run a prebuilt hosted AI scraper (it renders JS-heavy,
+   anti-bot pages and extracts fields server-side) and normalize the structured
+   JSON into flat listing rows.
 2. **`pipeline/`** — turn those rows into a small market report: median price,
    median by suburb, beds distribution, cheapest listings.
 
@@ -13,10 +13,10 @@ Everything is JSON in / JSON out. No database, no scheduler — just the two ste
 ## Setup
 ```bash
 pip install -r requirements.txt
-cp .env.example .env   # add your MrScraper token, a scraper UUID, and a target URL
+cp .env.example .env   # add your scraper API token, a scraper UUID, and a target URL
 ```
-Create the AI scraper once in the MrScraper dashboard (point it at a search-results
-page, let it auto-detect fields), then put its UUID in `SCRAPER_ID`.
+Create the AI scraper once in your scraping provider's dashboard (point it at a
+search-results page, let it auto-detect fields), then put its UUID in `SCRAPER_ID`.
 
 ## Run
 ```bash
