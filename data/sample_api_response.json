@@ -1,0 +1,41 @@
+{
+  "data": {
+    "data": {
+      "properties_for_sale": [
+        {
+          "link": "/property-apartment-nsw-haymarket-149471576?_x_tr_sl=es_x_tr_tl=en_x_tr_hl=en",
+          "status": "Under offer",
+          "address": "4001/2 Cunningham Street, Haymarket",
+          "bedrooms": 3,
+          "bathrooms": 3,
+          "agent_name": "Alex YE",
+          "car_spaces": 3,
+          "agent_company": "Noble Realty Group",
+          "property_type": "Apartment"
+        },
+        {
+          "link": "/property-apartment-nsw-haymarket-150065124?_x_tr_sl=es_x_tr_tl=en_x_tr_hl=en",
+          "address": "60/414-418 Pitt Street, Haymarket",
+          "bedrooms": 3,
+          "bathrooms": 2,
+          "agent_name": "Kai Zou",
+          "car_spaces": 2,
+          "price_guide": "1.4-1.45m",
+          "agent_company": "Highland Real Estate Solution - NORTH STRATHFIELD",
+          "property_type": "Apartment"
+        },
+        {
+          "link": "/property-apartment-nsw-haymarket-145894880?_x_tr_sl=es_x_tr_tl=en_x_tr_hl=en",
+          "status": "Under offer",
+          "address": "3262/65 Tumbalong Boulevard, Haymarket",
+          "bedrooms": 1,
+          "bathrooms": 1,
+          "agent_name": "Yating Wang (jenny)",
+          "car_spaces": 1,
+          "agent_company": "PW Realty - Premium",
+          "property_type": "Apartment"
+        }
+      ]
+    }
+  }
+}

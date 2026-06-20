@@ -1,0 +1,5 @@
+[
+  {"price": "Offers over $750,000", "address": "12 Smith St, Richmond VIC 3121", "suburb": "Richmond", "beds": 3, "baths": 2, "parking": 1, "property_type": "House", "url": "/property/123"},
+  {"price": "$1,200,000", "address": "5/9 Ocean Rd, Brighton VIC 3186", "suburb": "Brighton", "beds": 2, "baths": 1, "parking": 1, "property_type": "Apartment", "url": "/property/456"},
+  {"price": "Contact agent", "address": "88 Hill St, Richmond VIC 3121", "suburb": "Richmond", "beds": 4, "baths": 3, "parking": 2, "property_type": "Townhouse", "url": "/property/789"}
+]

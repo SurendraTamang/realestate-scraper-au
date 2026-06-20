@@ -1,0 +1,39 @@
+{
+  "count": 25,
+  "priced_count": 7,
+  "median_price": 1400000,
+  "min_price": 600000,
+  "max_price": 4750000,
+  "beds_distribution": {
+    "1": 6,
+    "2": 10,
+    "3": 8,
+    "4": 1
+  },
+  "median_price_by_suburb": {
+    "Haymarket": 1450000,
+    "Sydney": 1300000
+  },
+  "cheapest_5": [
+    {
+      "address": "252/298-304 Sussex Street, Sydney",
+      "price": 600000
+    },
+    {
+      "address": "1008/98 Gloucester Street, Sydney",
+      "price": 950000
+    },
+    {
+      "address": "2908/199 Castlereagh Street, Sydney",
+      "price": 1300000
+    },
+    {
+      "address": "60/414-418 Pitt Street, Haymarket",
+      "price": 1400000
+    },
+    {
+      "address": "105/10 Nicolle Walk, Haymarket",
+      "price": 1500000
+    }
+  ]
+}
